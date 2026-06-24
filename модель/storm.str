@@ -1,0 +1,112 @@
+$title
+	2d seBaltic
+	storm
+	GRID/grid
+$end
+
+$para
+	itanf = '2024-11-02::00:00:00' itend = '2024-11-03::00:00:00'
+
+	idtout = '1h'
+        idtext = '1h'
+
+	date = 20240101
+
+        ireib = 5      czdef = 2.5e-3
+        iwtype = 2     dragco = 2.5e-3
+
+        icor = 1       dlat = 54.
+        ilin = 0
+        idt = 300
+        coumax = 0.8 itsplt = 2 idtsyn = '1h'
+        ahpar = 0.3  idhtyp = 2
+
+        #3D
+
+        iturb = 1      ievap = 1       hmin = 1.    aapar = 0.
+$end
+
+$levels
+        1 2 3 4 5 6 7 8 9 10 12 15 20 30 40 50
+        60 70 80 90 100 110 120 130 140 145
+$end
+
+$bound1
+       kbound =
+	24
+	23
+    22
+    21
+    20
+    19
+    18
+    17
+    16
+    15
+    14
+    13
+    12
+    11
+    10
+    9
+    8
+    7
+    6
+    5
+    4
+    3
+    2
+    1
+    414
+    413
+    412
+    411
+       	ibtyp 	= 1
+       	intpol 	= 2
+        tnudge 	= 3600
+
+	boundn 	= 'INPUT/boundn_L.dat'
+
+$end
+------------------------------------------------------
+
+$extra
+        946
+        944
+        942
+        940
+        938
+        936
+        934
+        932
+        930
+        928
+        926
+        924
+        922
+        920
+        918
+        916
+        914
+        912
+        910
+        908
+        906
+        904
+        902
+        900
+        898
+        896
+        894
+        892
+        890
+        888
+        886
+
+$end
+
+$name
+        wind = 'INPUT/u_v_p.fem'
+        gotmpa = 'INPUT/gotmturb.nml'
+
+$end

@@ -1,0 +1,101 @@
+$title
+	2d seBaltic
+	5_90
+	GRID/grid
+$end
+
+$para
+	itanf = '2024-01-01::00:00:00' itend = '2024-06-30::23:00:00'
+
+	idtout = '1d'
+        idtext = '1d'
+
+	date = 20240101
+
+        ireib = 5      czdef = 2.5e-3
+        iwtype = 3     dragco = 2.5e-3
+
+        icor = 1       dlat = 54.
+        ilin = 0
+        idt = 3000
+        coumax = 0.8 itsplt = 2 idtsyn = '1h'
+        ahpar = 0.3  idhtyp = 2
+$end
+
+------- boundary --------
+$bound1
+       kbound =
+	24
+	23
+    22
+    21
+    20
+    19
+    18
+    17
+    16
+    15
+    14
+    13
+    12
+    11
+    10
+    9
+    8
+    7
+    6
+    5
+    4
+    3
+    2
+    1
+    414
+    413
+    412
+    411
+       	ibtyp 	= 1
+       	intpol 	= 2
+        tnudge 	= 3600
+
+	boundn 	= 'INPUT/boundn_L_2.dat'
+
+$end
+------------------------------------------------------
+
+$extra
+        946
+        944
+        942
+        940
+        938
+        936
+        934
+        932
+        930
+        928
+        926
+        924
+        922
+        920
+        918
+        916
+        914
+        912
+        910
+        908
+        906
+        904
+        902
+        900
+        898
+        896
+        894
+        892
+        890
+        888
+        886
+$end
+
+$name
+	wind = 'INPUT/wind/dates_data.txt'
+$end
